@@ -20,3 +20,10 @@ Instead of using traditional `.sh` scripts only, this project explores using Jup
 - Combine documentation and execution
 - Track changes using Git
 - Practice proper GitHub project structure
+
+## 🛠 Technologies Used
+
+- Bash
+- Jupyter Notebook
+- Git
+- GitHub
