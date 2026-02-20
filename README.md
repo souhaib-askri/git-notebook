@@ -27,3 +27,16 @@ Instead of using traditional `.sh` scripts only, this project explores using Jup
 - Jupyter Notebook
 - Git
 - GitHub
+
+## 📂 Project Structure
+
+```
+
+bash-jupyter-notebook/
+│
+├── notebooks/        # Jupyter notebooks containing Bash experiments
+├── scripts/          # Optional standalone bash scripts
+├── README.md         # Project documentation
+└── .gitignore
+
+```
