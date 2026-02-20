@@ -12,3 +12,11 @@ Instead of using traditional `.sh` scripts only, this project explores using Jup
 - A documentation + execution environment
 - A teaching and experimentation tool
 - A reproducible workflow for shell automation
+
+## 🎯 Objectives
+
+- Demonstrate advanced Bash usage inside Jupyter
+- Organize shell commands into structured cells
+- Combine documentation and execution
+- Track changes using Git
+- Practice proper GitHub project structure
