@@ -1,0 +1,14 @@
+# Bash Jupyter Notebook
+
+An experimental project that integrates Bash scripting into a Jupyter Notebook environment to create an interactive shell-based workflow.
+
+## 📌 Project Idea
+
+The goal of this project is to build a Jupyter Notebook environment where Bash commands and scripts can be executed interactively, documented, and tested in a structured way.
+
+Instead of using traditional `.sh` scripts only, this project explores using Jupyter Notebook as:
+
+- An interactive Bash playground
+- A documentation + execution environment
+- A teaching and experimentation tool
+- A reproducible workflow for shell automation
