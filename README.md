@@ -20,3 +20,16 @@ Instead of using traditional `.sh` scripts only, this project explores using Jup
 - Combine documentation and execution
 - Track changes using Git
 - Practice proper GitHub project structure
+
+## 📂 Project Structure
+
+```
+
+bash-jupyter-notebook/
+│
+├── notebooks/        # Jupyter notebooks containing Bash experiments
+├── scripts/          # Optional standalone bash scripts
+├── README.md         # Project documentation
+└── .gitignore
+
+```
